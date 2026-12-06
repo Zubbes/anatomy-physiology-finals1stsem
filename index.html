@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ANATOMY &amp; PHYSIOLOGY // MC 1 STUDY WORKBENCH</title>
+  <title>ANATOMY &amp; PHYSIOLOGY</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -60,23 +60,15 @@
       <div class="flex flex-col md:flex-row md:items-center md:justify-between py-3 gap-3">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-3">
-            <div class="w-9 h-9 rounded-lg bg-[#0D9488] text-white flex items-center justify-center font-mono font-bold text-sm shadow-sm">
-              MC1
-            </div>
             <div>
               <h1 class="text-sm sm:text-base font-bold tracking-tight text-[#0F172A]">
-                ANATOMY &amp; PHYSIOLOGY <span class="text-[#0D9488]">//</span> MC 1 STUDY WORKBENCH
+                ANATOMY &amp; PHYSIOLOGY
               </h1>
-              <p class="text-xs text-[#475569]">San Pedro College &bull; School of Nursing &bull; BSN Level 1 Curriculum (Ch. 11–15)</p>
             </div>
-          </div>
-          <!-- Compact Progress Badge on Mobile -->
-          <div class="flex md:hidden items-center gap-2 bg-[#F8FAFC] border border-[#E2E8F0] px-2.5 py-1 rounded-lg">
-            <span class="text-xs font-mono font-semibold text-[#0D9488]" id="progress-text-mobile">0%</span>
           </div>
         </div>
 
-        <!-- Search & Mastery Progress -->
+        <!-- Search -->
         <div class="flex items-center gap-3 w-full md:w-auto">
           <div class="relative flex-1 md:w-72">
             <svg class="w-4 h-4 text-[#475569] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -90,26 +82,16 @@
             />
             <button id="clear-search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-xs text-[#475569] hover:text-[#0F172A]" title="Clear search">&times;</button>
           </div>
-
-          <div class="hidden md:flex items-center gap-2.5 bg-[#F8FAFC] border border-[#E2E8F0] px-3 py-1.5 rounded-lg">
-            <div class="text-right">
-              <div class="text-[11px] font-medium text-[#475569] leading-none">Study Mastery</div>
-              <div class="text-xs font-mono font-semibold text-[#0F172A] mt-0.5" id="progress-label">0 / 26 Reviewed</div>
-            </div>
-            <div class="w-16 h-2 bg-[#E2E8F0] rounded-full overflow-hidden">
-              <div id="progress-bar" class="h-full bg-[#0D9488] transition-all duration-300" style="width: 0%"></div>
-            </div>
-          </div>
         </div>
       </div>
 
       <!-- Navigation Tabs -->
       <nav id="main-nav" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-2.5 pt-0.5" aria-label="Primary Tabs">
-        <button data-tab="ch11" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 11 Lymphatic</button>
-        <button data-tab="ch12" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 12 Respiratory</button>
-        <button data-tab="ch13" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 13 Digestive</button>
-        <button data-tab="ch14" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 14 Urinary</button>
-        <button data-tab="ch15" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Ch. 15 Reproductive</button>
+        <button data-tab="ch11" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Lymphatic</button>
+        <button data-tab="ch12" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Respiratory</button>
+        <button data-tab="ch13" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Digestive</button>
+        <button data-tab="ch14" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Urinary</button>
+        <button data-tab="ch15" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border">Reproductive</button>
         <div class="h-5 w-[1px] bg-[#E2E8F0] mx-1 shrink-0"></div>
         <button data-tab="lab3d" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium whitespace-nowrap transition border flex items-center gap-1.5">
           <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span> 3D Anatomy Lab
@@ -135,35 +117,34 @@
   <!-- MAIN WORKSPACE CONTAINER -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
 
-    <!-- ==================== CHAPTER 11: LYMPHATIC & IMMUNITY ==================== -->
+    <!-- ==================== LYMPHATIC & IMMUNITY ==================== -->
     <section id="view-ch11" class="view-section space-y-6">
       <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-teal-50 text-[#0D9488] text-xs font-mono font-semibold mb-2">
-            CHAPTER 11 &bull; IMMUNOLOGY &amp; LYMPHATIC SYSTEM
+            IMMUNOLOGY &amp; LYMPHATIC SYSTEM
           </div>
           <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">The Lymphatic System &amp; Immunity</h2>
           <p class="text-sm text-[#475569] mt-1">Fluid homeostasis, lipid absorption via lacteals, primary/secondary lymphoid organs, innate &amp; adaptive defenses, immunoglobulins, T-cell subsets, and hypersensitivity reactions.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          <button onclick="toggleChapterAccordions('view-ch11', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
-          <button onclick="toggleChapterAccordions('view-ch11', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
+          <button onclick="toggleLessonAccordions('view-ch11', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
+          <button onclick="toggleLessonAccordions('view-ch11', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
         </div>
       </div>
 
-      <div class="space-y-4 chapter-accordions">
-        <!-- Lesson 11.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-1">
+      <div class="space-y-4 lesson-groups">
+        <!-- Lesson 1 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.1</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Lymph, Lymphatic Vessels &amp; Circulation Mechanics</h3>
                 <p class="text-xs text-[#475569]">Interstitial fluid recovery (~3 L/day), blind-ended capillaries, minivalves, trunks, and Right Lymphatic vs. Thoracic Duct</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -193,18 +174,17 @@
           </div>
         </article>
 
-        <!-- Lesson 11.2 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-2">
+        <!-- Lesson 2 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.2</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Primary &amp; Secondary Lymphatic Organs + MALT</h3>
                 <p class="text-xs text-[#475569]">Red bone marrow, thymus (thymosin &amp; involution), lymph nodes, spleen (red vs. white pulp), tonsils, and Peyer's patches</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -253,18 +233,17 @@
           </div>
         </article>
 
-        <!-- Lesson 11.3 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-3">
+        <!-- Lesson 3 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.3</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Innate (Nonspecific) vs. Adaptive (Specific) Immunity</h3>
                 <p class="text-xs text-[#475569]">1st &amp; 2nd lines of defense (NK cells, interferons, complement, inflammation, fever) vs. 3rd line antigen-specific memory</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -304,18 +283,17 @@
           </div>
         </article>
 
-        <!-- Lesson 11.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-4">
+        <!-- Lesson 4 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.4</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Immunoglobulins (IgG, IgA, IgM, IgE, IgD) &amp; T-Cell Subsets</h3>
                 <p class="text-xs text-[#475569]">Antibody structure &amp; functions (PLAN actions), CD4+ Helper T-cells (MHC-II), CD8+ Cytotoxic T-cells (MHC-I), Memory &amp; Treg</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -382,18 +360,17 @@
           </div>
         </article>
 
-        <!-- Lesson 11.5 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="11-5">
+        <!-- Lesson 5 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">11.5</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">5</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Active vs. Passive Immunity &amp; Types I–IV Hypersensitivity</h3>
                 <p class="text-xs text-[#475569]">Natural vs. artificial acquisition and Gell &amp; Coombs hypersensitivity mechanisms (ACID mnemonic)</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -464,35 +441,34 @@
       </div>
     </section>
 
-    <!-- ==================== CHAPTER 12: RESPIRATORY SYSTEM ==================== -->
+    <!-- ==================== RESPIRATORY SYSTEM ==================== -->
     <section id="view-ch12" class="view-section hidden space-y-6">
       <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-blue-50 text-[#2563EB] text-xs font-mono font-semibold mb-2">
-            CHAPTER 12 &bull; PULMONARY ANATOMY &amp; GAS PHYSIOLOGY
+            PULMONARY ANATOMY &amp; GAS PHYSIOLOGY
           </div>
           <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">The Respiratory System</h2>
           <p class="text-sm text-[#475569] mt-1">Conducting vs. respiratory zones, alveolar surfactant, pleural mechanics &amp; Boyle's law, spirometry volumes, Dalton's law, Bohr effect, CO2 transport, and acid-base compensation.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          <button onclick="toggleChapterAccordions('view-ch12', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
-          <button onclick="toggleChapterAccordions('view-ch12', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
+          <button onclick="toggleLessonAccordions('view-ch12', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
+          <button onclick="toggleLessonAccordions('view-ch12', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
         </div>
       </div>
 
-      <div class="space-y-4 chapter-accordions">
-        <!-- Lesson 12.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-1">
+      <div class="space-y-4 lesson-groups">
+        <!-- Lesson 1 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.1</span>
+              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Upper/Lower Tracts, Alveoli, Pleura &amp; Pneumothorax</h3>
                 <p class="text-xs text-[#475569]">Conducting vs. respiratory zones, Type I &amp; II alveolar cells, surfactant (LaPlace's law), and intrapleural pressure</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -521,18 +497,17 @@
           </div>
         </article>
 
-        <!-- Lesson 12.2 + INTERACTIVE SPIROMETRY SIMULATOR -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-2">
+        <!-- Lesson 2 + INTERACTIVE SPIROMETRY SIMULATOR -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.2</span>
+              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Mechanism of Ventilation (Boyle's Law) &amp; Interactive Spirometry Simulator</h3>
                 <p class="text-xs text-[#475569]">Inspiratory/expiratory pressure gradients, lung compliance, and live pulmonary volume/capacity calculator</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -645,18 +620,17 @@
           </div>
         </article>
 
-        <!-- Lesson 12.3 + INTERACTIVE BOHR EFFECT SHIFTER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-3">
+        <!-- Lesson 3 + INTERACTIVE BOHR EFFECT SHIFTER -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.3</span>
+              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Dalton's Law, Gas Exchange, Oxygen-Hemoglobin Dissociation Curve &amp; Bohr Effect</h3>
                 <p class="text-xs text-[#475569]">Alveolar vs. systemic partial pressures (PO2/PCO2), cooperative O2 binding, and interactive Bohr curve shifter</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -762,18 +736,17 @@
           </div>
         </article>
 
-        <!-- Lesson 12.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="12-4">
+        <!-- Lesson 4 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">12.4</span>
+              <span class="w-7 h-7 rounded-lg bg-blue-50 text-[#2563EB] font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">CO<sub>2</sub> Transport, Brainstem Control, Chemoreceptors &amp; Acid-Base Compensation</h3>
                 <p class="text-xs text-[#475569]">Bicarbonate buffer system &amp; chloride shift, DRG/VRG/pontine centers, central vs. peripheral chemoreceptors, and ABG rules</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -841,35 +814,34 @@
       </div>
     </section>
 
-    <!-- ==================== CHAPTER 13: DIGESTIVE SYSTEM ==================== -->
+    <!-- ==================== DIGESTIVE SYSTEM ==================== -->
     <section id="view-ch13" class="view-section hidden space-y-6">
       <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-amber-50 text-[#D97706] text-xs font-mono font-semibold mb-2">
-            CHAPTER 13 &bull; GASTROINTESTINAL ANATOMY, METABOLISM &amp; HEPATOBILIARY
+            GASTROINTESTINAL ANATOMY, METABOLISM &amp; HEPATOBILIARY
           </div>
           <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">The Digestive System</h2>
           <p class="text-sm text-[#475569] mt-1">Alimentary canal vs. accessory organs, 4 GI wall tunics, regional specialization, GI hormones &amp; motility, macromolecule chemical digestion, metabolism/BMR, and Mina's clinical case study.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          <button onclick="toggleChapterAccordions('view-ch13', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
-          <button onclick="toggleChapterAccordions('view-ch13', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
+          <button onclick="toggleLessonAccordions('view-ch13', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
+          <button onclick="toggleLessonAccordions('view-ch13', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
         </div>
       </div>
 
-      <div class="space-y-4 chapter-accordions">
-        <!-- Lesson 13.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-1">
+      <div class="space-y-4 lesson-groups">
+        <!-- Lesson 1 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.1</span>
+              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Alimentary Canal vs. Accessory Organs &amp; The 4 GI Wall Layers</h3>
                 <p class="text-xs text-[#475569]">Mucosa, Submucosa (Meissner's plexus), Muscularis Externa (Auerbach's plexus), and Serosa/Adventitia</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -895,18 +867,17 @@
           </div>
         </article>
 
-        <!-- Lesson 13.2 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-2">
+        <!-- Lesson 2 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.2</span>
+              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Regional GI Organs: Esophagus/GERD, Stomach/PUD, Small Intestine, Hepatobiliary &amp; Colon</h3>
                 <p class="text-xs text-[#475569]">Parietal &amp; Chief cells, villi/microvilli, Sphincter of Oddi, and gut microbiota</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -937,18 +908,17 @@
           </div>
         </article>
 
-        <!-- Lesson 13.3 + INTERACTIVE NUTRIENT TRACER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-3">
+        <!-- Lesson 3 + INTERACTIVE NUTRIENT TRACER -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.3</span>
+              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">GI Motility, Hormones (Gastrin, Secretin, CCK, GIP) &amp; Nutrient Digestion Tracer</h3>
                 <p class="text-xs text-[#475569]">Peristalsis vs. segmentation, endocrine regulation, and interactive macromolecule enzyme &amp; absorption pathway tracer</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -991,18 +961,17 @@
           </div>
         </article>
 
-        <!-- Lesson 13.4 + MINA'S CASE ANALYSIS REVEAL -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="13-4">
+        <!-- Lesson 4 + MINA'S CASE ANALYSIS REVEAL -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">13.4</span>
+              <span class="w-7 h-7 rounded-lg bg-amber-50 text-[#D97706] font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Metabolism, Cellular Respiration, BMR &amp; Clinical Case: Mina's Cholelithiasis &amp; Acute Pancreatitis</h3>
                 <p class="text-xs text-[#475569]">Anabolism vs. catabolism, ATP yield (30–32 ATP), basal metabolic rate, and interactive nursing case analysis</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1084,35 +1053,34 @@
       </div>
     </section>
 
-    <!-- ==================== CHAPTER 14: URINARY SYSTEM ==================== -->
+    <!-- ==================== URINARY SYSTEM ==================== -->
     <section id="view-ch14" class="view-section hidden space-y-6">
       <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-teal-50 text-[#0D9488] text-xs font-mono font-semibold mb-2">
-            CHAPTER 14 &bull; RENAL PHYSIOLOGY, FLUID/ELECTROLYTES &amp; URINALYSIS
+            RENAL PHYSIOLOGY, FLUID/ELECTROLYTES &amp; URINALYSIS
           </div>
           <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">The Urinary System</h2>
           <p class="text-sm text-[#475569] mt-1">Gross renal anatomy, cortical vs. juxtamedullary nephrons, 5 systemic functions, NFP &amp; GFR autoregulation, tubular reabsorption/secretion, countercurrent multiplier &amp; diuretics, RAAS, endocrine functions, and urinalysis interpretation.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          <button onclick="toggleChapterAccordions('view-ch14', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
-          <button onclick="toggleChapterAccordions('view-ch14', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
+          <button onclick="toggleLessonAccordions('view-ch14', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
+          <button onclick="toggleLessonAccordions('view-ch14', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
         </div>
       </div>
 
-      <div class="space-y-4 chapter-accordions">
-        <!-- Lesson 14.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-1">
+      <div class="space-y-4 lesson-groups">
+        <!-- Lesson 1 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.1</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Urinary Tract Organs, Nephron Anatomy (Cortical vs. Juxtamedullary) &amp; 5 Systemic Functions</h3>
                 <p class="text-xs text-[#475569]">Retroperitoneal kidneys, micturition sphincters, ~1 million nephrons/kidney, and systemic homeostatic roles</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1140,18 +1108,17 @@
           </div>
         </article>
 
-        <!-- Lesson 14.2 + INTERACTIVE NFP CALCULATOR -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-2">
+        <!-- Lesson 2 + INTERACTIVE NFP CALCULATOR -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.2</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Step 1: Glomerular Filtration, Interactive NFP Calculator &amp; GFR Autoregulation</h3>
                 <p class="text-xs text-[#475569]">3-layer filtration membrane, NFP = GHP &minus; (CHP + BCOP), myogenic &amp; tubuloglomerular feedback</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1224,18 +1191,17 @@
           </div>
         </article>
 
-        <!-- Lesson 14.3 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-3">
+        <!-- Lesson 3 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.3</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Steps 2 &amp; 3: Tubular Reabsorption/Secretion, Countercurrent Multiplier &amp; Diuretics</h3>
                 <p class="text-xs text-[#475569]">PCT bulk reabsorption &amp; transport maximum (Tm), Loop of Henle countercurrent, Vasa Recta, and Loop/Thiazide/K+-sparing diuretics</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1263,18 +1229,17 @@
           </div>
         </article>
 
-        <!-- Lesson 14.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-4">
+        <!-- Lesson 4 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.4</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Complete RAAS Cascade, ACE Inhibitors/ARBs, ANP, EPO &amp; Vitamin D Activation</h3>
                 <p class="text-xs text-[#475569]">Juxtaglomerular apparatus triggers, Angiotensin II systemic effects, and counter-regulatory natriuretic peptides</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1308,18 +1273,17 @@
           </div>
         </article>
 
-        <!-- Lesson 14.5 + INTERACTIVE URINALYSIS INTERPRETER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="14-5">
+        <!-- Lesson 5 + INTERACTIVE URINALYSIS INTERPRETER -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">14.5</span>
+              <span class="w-7 h-7 rounded-lg bg-teal-50 text-[#0D9488] font-mono text-xs font-bold flex items-center justify-center shrink-0">5</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Urine Formation Summary &amp; Interactive Urinalysis Dipstick / Sediment Interpreter</h3>
                 <p class="text-xs text-[#475569]">Normal urine characteristics (~1–2 L/day, pH 4.5–8.0, SG 1.005–1.030) and diagnostic sediment casts, cells &amp; crystals</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1360,35 +1324,34 @@
       </div>
     </section>
 
-    <!-- ==================== CHAPTER 15: REPRODUCTIVE SYSTEM ==================== -->
+    <!-- ==================== REPRODUCTIVE SYSTEM ==================== -->
     <section id="view-ch15" class="view-section hidden space-y-6">
       <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-indigo-50 text-[#4F46E5] text-xs font-mono font-semibold mb-2">
-            CHAPTER 15 &bull; GAMETOGENESIS, ENDOCRINE CYCLES &amp; EMBRYOGENESIS
+            GAMETOGENESIS, ENDOCRINE CYCLES &amp; EMBRYOGENESIS
           </div>
           <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">The Reproductive System</h2>
           <p class="text-sm text-[#475569] mt-1">Male SEVEN UP sperm pathway &amp; accessory glands, female anatomy &amp; uterine layers, spermatogenesis vs. oogenesis (meiotic arrests &amp; Trisomy 21), 28-day ovarian/uterine/hormone cycle scrubber, contraception, menopause, and fertilization/implantation.</p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
-          <button onclick="toggleChapterAccordions('view-ch15', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
-          <button onclick="toggleChapterAccordions('view-ch15', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
+          <button onclick="toggleLessonAccordions('view-ch15', true)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Expand All</button>
+          <button onclick="toggleLessonAccordions('view-ch15', false)" class="px-3 py-1.5 text-xs font-medium bg-[#F8FAFC] hover:bg-slate-100 border border-[#E2E8F0] rounded-lg transition">Collapse All</button>
         </div>
       </div>
 
-      <div class="space-y-4 chapter-accordions">
-        <!-- Lesson 15.1 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-1">
+      <div class="space-y-4 lesson-groups">
+        <!-- Lesson 1 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.1</span>
+              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">1</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Male &amp; Female Reproductive Anatomy, SEVEN UP Pathway &amp; Ectopic Pregnancy / HPV</h3>
                 <p class="text-xs text-[#475569]">Testicular thermoregulation, accessory glands, ovum pathway, uterine layers, and clinical correlations</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1419,18 +1382,17 @@
           </div>
         </article>
 
-        <!-- Lesson 15.2 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-2">
+        <!-- Lesson 2 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.2</span>
+              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">2</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Spermatogenesis vs. Oogenesis, Meiotic Arrests &amp; AMA / Trisomy 21</h3>
                 <p class="text-xs text-[#475569]">HPG axis (GnRH, LH, FSH, Testosterone, Inhibin), Prophase I &amp; Metaphase II arrests, and nondisjunction</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1475,18 +1437,17 @@
           </div>
         </article>
 
-        <!-- Lesson 15.3 + INTERACTIVE 28-DAY CYCLE SCRUBBER -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-3">
+        <!-- Lesson 3 + INTERACTIVE 28-DAY CYCLE SCRUBBER -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.3</span>
+              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">3</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Interactive 28-Day Ovarian, Uterine &amp; 4-Hormone Cycle Scrubber</h3>
                 <p class="text-xs text-[#475569]">Follicular/Ovulation/Luteal phases, Menstrual/Proliferative/Secretory endometrium, and FSH/LH/Estrogen/Progesterone waves</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1561,18 +1522,17 @@
           </div>
         </article>
 
-        <!-- Lesson 15.4 -->
-        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm" data-lesson-id="15-4">
+        <!-- Lesson 4 -->
+        <article class="lesson-card bg-white border border-[#E2E8F0] rounded-xl overflow-hidden shadow-sm">
           <button class="accordion-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50/70 transition">
             <div class="flex items-center gap-3">
-              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">15.4</span>
+              <span class="w-7 h-7 rounded-lg bg-indigo-50 text-[#4F46E5] font-mono text-xs font-bold flex items-center justify-center shrink-0">4</span>
               <div>
                 <h3 class="text-base font-semibold text-[#0F172A]">Contraception, Menopause / HRT &amp; Fertilization to Implantation (hCG)</h3>
                 <p class="text-xs text-[#475569]">COCs, Progestin-only methods, Plan B (levonorgestrel), menopause physiology, cleavage, morula, blastocyst &amp; hCG</p>
               </div>
             </div>
             <div class="flex items-center gap-2">
-              <span class="reviewed-badge hidden text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200">Reviewed</span>
               <svg class="chevron w-5 h-5 text-[#475569] transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
             </div>
           </button>
@@ -1609,7 +1569,7 @@
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-blue-50 text-[#2563EB] text-xs font-mono font-semibold mb-2">
-              INTERACTIVE THREE.JS WEBGL LAB &bull; ORBIT &amp; HOTSPOT INSPECTOR
+              INTERACTIVE 3D MODELS
             </div>
             <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">3D Physiological &amp; Anatomical Structures Lab</h2>
             <p class="text-sm text-[#475569] mt-1">Drag to rotate (360&deg;), scroll/pinch to zoom, and click any numbered anatomical structure button or 3D mesh to inspect physiological details.</p>
@@ -1631,7 +1591,7 @@
           <div class="px-4 py-3 border-b border-[#E2E8F0] bg-[#F8FAFC] flex flex-wrap items-center justify-between gap-2">
             <div>
               <h3 id="model-title" class="text-sm sm:text-base font-bold text-[#0F172A]">Model 1: Nephron &amp; Renal Corpuscle</h3>
-              <p id="model-subtitle" class="text-xs text-[#475569]">Chapter 14 &bull; Structural &amp; Functional Unit of the Kidney</p>
+              <p id="model-subtitle" class="text-xs text-[#475569]">Structural &amp; Functional Unit of the Kidney</p>
             </div>
             <div class="flex items-center gap-2">
               <button type="button" id="toggle-rotate-btn" onclick="toggleAutoRotate3D()" class="px-2.5 py-1 text-xs font-medium rounded-md bg-white border border-[#E2E8F0] hover:border-[#2563EB] text-[#0F172A]">
@@ -1643,9 +1603,6 @@
             </div>
           </div>
           <div id="three-container" class="relative w-full h-[380px] sm:h-[460px] bg-gradient-to-b from-slate-100 to-slate-200/70 cursor-grab active:cursor-grabbing">
-            <div class="absolute bottom-3 left-3 bg-white/90 backdrop-blur px-2.5 py-1 rounded-md border border-[#E2E8F0] text-[11px] font-mono text-[#475569] pointer-events-none">
-              Drag: Orbit &bull; Scroll: Zoom &bull; Click Mesh/Hotspot: Inspect
-            </div>
           </div>
         </div>
 
@@ -1684,9 +1641,9 @@
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-indigo-50 text-[#4F46E5] text-xs font-mono font-semibold mb-2">
-              INTERACTIVE PATHWAY DIAGRAMS &bull; CLICK ANY NODE
+              INTERACTIVE PATHWAY DIAGRAMS
             </div>
-            <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">Physiological Concept Flowcharts (Ch. 11–15)</h2>
+            <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">Physiological Concept Flowcharts</h2>
             <p class="text-sm text-[#475569] mt-1">Click any stage/node in the interactive SVG diagrams below to highlight regulatory mechanisms and read detailed step rationales.</p>
           </div>
           <div class="flex flex-wrap gap-2" id="flow-selector-btns">
@@ -1726,10 +1683,10 @@
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
           <div>
             <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-md bg-rose-50 text-[#E11D48] text-xs font-mono font-semibold mb-2">
-              SPC BSN LEVEL 1 EXAM MASTERY BANK &bull; 35 NCLEX-STYLE ITEMS
+              PRACTICE TESTS
             </div>
-            <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">MC 1 Anatomy &amp; Physiology Practice Quizzes</h2>
-            <p class="text-sm text-[#475569] mt-1">Filter by chapter, select your answer for immediate clinical feedback, and review comprehensive rationales for both correct answers and distractors.</p>
+            <h2 class="text-xl sm:text-2xl font-bold text-[#0F172A]">Anatomy &amp; Physiology Practice Quizzes</h2>
+            <p class="text-sm text-[#475569] mt-1">Filter by body system, select your answer for immediate clinical feedback, and review comprehensive rationales for both correct answers and distractors.</p>
           </div>
 
           <div class="flex items-center gap-3 bg-[#F8FAFC] border border-[#E2E8F0] px-4 py-2.5 rounded-xl shrink-0">
@@ -1743,14 +1700,14 @@
           </div>
         </div>
 
-        <!-- Chapter Filter Pills -->
+        <!-- System Filter Pills -->
         <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t border-[#E2E8F0]" id="quiz-filter-btns">
-          <button type="button" onclick="filterQuiz('all')" data-qfilter="all" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#0F172A] text-white transition">All Chapters (35)</button>
-          <button type="button" onclick="filterQuiz('11')" data-qfilter="11" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Ch. 11 Lymphatic (7)</button>
-          <button type="button" onclick="filterQuiz('12')" data-qfilter="12" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Ch. 12 Respiratory (7)</button>
-          <button type="button" onclick="filterQuiz('13')" data-qfilter="13" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Ch. 13 Digestive (7)</button>
-          <button type="button" onclick="filterQuiz('14')" data-qfilter="14" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Ch. 14 Urinary (7)</button>
-          <button type="button" onclick="filterQuiz('15')" data-qfilter="15" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Ch. 15 Reproductive (7)</button>
+          <button type="button" onclick="filterQuiz('all')" data-qfilter="all" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#0F172A] text-white transition">All Systems (35)</button>
+          <button type="button" onclick="filterQuiz('11')" data-qfilter="11" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Lymphatic (7)</button>
+          <button type="button" onclick="filterQuiz('12')" data-qfilter="12" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Respiratory (7)</button>
+          <button type="button" onclick="filterQuiz('13')" data-qfilter="13" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Digestive (7)</button>
+          <button type="button" onclick="filterQuiz('14')" data-qfilter="14" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Urinary (7)</button>
+          <button type="button" onclick="filterQuiz('15')" data-qfilter="15" class="qfilter-btn px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#F8FAFC] border border-[#E2E8F0] text-[#0F172A] transition">Reproductive (7)</button>
         </div>
       </div>
 
@@ -1762,8 +1719,7 @@
   <!-- FOOTER -->
   <footer class="bg-white border-t border-[#E2E8F0] mt-12 py-5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#475569]">
-      <span><strong>ANATOMY &amp; PHYSIOLOGY // MC 1 STUDY WORKBENCH</strong> &bull; San Pedro College School of Nursing (BSN Level 1)</span>
-      <span class="font-mono">Chapters 11–15 &bull; Interactive Clinical &amp; 3D Study Resource</span>
+      <span><strong>ANATOMY &amp; PHYSIOLOGY</strong></span>
     </div>
   </footer>
 
@@ -1774,15 +1730,12 @@
     // =========================================================================
     const state = {
       activeTab: 'ch11',
-      reviewedLessons: new Set(['11-1']),
       quizFilter: 'all',
       quizAnswers: {},
       activeModel: 'nephron',
       autoRotate: true,
       activeFlowchart: 1
     };
-
-    const TOTAL_LESSONS = 22;
 
     function switchTab(tabId) {
       state.activeTab = tabId;
@@ -1812,27 +1765,8 @@
     });
 
     // =========================================================================
-    // 2. ACCORDIONS & PROGRESS TRACKING
+    // 2. ACCORDIONS
     // =========================================================================
-    function updateProgressUI() {
-      const count = state.reviewedLessons.size;
-      const pct = Math.min(100, Math.round((count / TOTAL_LESSONS) * 100));
-      const label = document.getElementById('progress-label');
-      const bar = document.getElementById('progress-bar');
-      const mob = document.getElementById('progress-text-mobile');
-      if (label) label.textContent = `${count} / ${TOTAL_LESSONS} Reviewed`;
-      if (bar) bar.style.width = `${pct}%`;
-      if (mob) mob.textContent = `${pct}%`;
-
-      document.querySelectorAll('.lesson-card').forEach(card => {
-        const id = card.dataset.lessonId;
-        const badge = card.querySelector('.reviewed-badge');
-        if (badge && state.reviewedLessons.has(id)) {
-          badge.classList.remove('hidden');
-        }
-      });
-    }
-
     document.querySelectorAll('.accordion-trigger').forEach(trigger => {
       trigger.addEventListener('click', () => {
         const card = trigger.closest('.lesson-card');
@@ -1843,8 +1777,6 @@
         if (isHidden) {
           content.classList.remove('hidden');
           chevron.style.transform = 'rotate(180deg)';
-          state.reviewedLessons.add(card.dataset.lessonId);
-          updateProgressUI();
         } else {
           content.classList.add('hidden');
           chevron.style.transform = 'rotate(0deg)';
@@ -1852,7 +1784,7 @@
       });
     });
 
-    function toggleChapterAccordions(sectionId, expand) {
+    function toggleLessonAccordions(sectionId, expand) {
       const section = document.getElementById(sectionId);
       if (!section) return;
       section.querySelectorAll('.lesson-card').forEach(card => {
@@ -1861,13 +1793,11 @@
         if (expand) {
           content.classList.remove('hidden');
           chevron.style.transform = 'rotate(180deg)';
-          state.reviewedLessons.add(card.dataset.lessonId);
         } else {
           content.classList.add('hidden');
           chevron.style.transform = 'rotate(0deg)';
         }
       });
-      updateProgressUI();
     }
 
     // =========================================================================
@@ -1891,7 +1821,7 @@
       searchStatusBar.classList.remove('hidden');
 
       let totalMatches = 0;
-      let firstMatchedChapter = null;
+      let firstMatchedSection = null;
 
       ['ch11', 'ch12', 'ch13', 'ch14', 'ch15'].forEach(chId => {
         const sec = document.getElementById(`view-${chId}`);
@@ -1904,20 +1834,20 @@
             content.classList.remove('hidden');
             chevron.style.transform = 'rotate(180deg)';
             totalMatches++;
-            if (!firstMatchedChapter) firstMatchedChapter = chId;
+            if (!firstMatchedSection) firstMatchedSection = chId;
           } else {
             card.classList.add('hidden');
           }
         });
       });
 
-      searchStatusText.textContent = `Found ${totalMatches} matching lesson module(s) across Chapters 11–15 for "${searchInput.value.trim()}".`;
-      if (firstMatchedChapter && ['lab3d', 'flowcharts', 'quizzes'].includes(state.activeTab)) {
-        switchTab(firstMatchedChapter);
-      } else if (firstMatchedChapter) {
+      searchStatusText.textContent = `Found ${totalMatches} matching lesson module(s) across the five body systems for "${searchInput.value.trim()}".`;
+      if (firstMatchedSection && ['lab3d', 'flowcharts', 'quizzes'].includes(state.activeTab)) {
+        switchTab(firstMatchedSection);
+      } else if (firstMatchedSection) {
         const currentSec = document.getElementById(`view-${state.activeTab}`);
         const visibleInCurrent = currentSec ? currentSec.querySelectorAll('.lesson-card:not(.hidden)').length : 0;
-        if (visibleInCurrent === 0) switchTab(firstMatchedChapter);
+        if (visibleInCurrent === 0) switchTab(firstMatchedSection);
       }
     }
 
@@ -1932,7 +1862,7 @@
     });
 
     // =========================================================================
-    // 4. CHAPTER 12 SIMULATORS (SPIROMETRY & BOHR EFFECT)
+    // 4. RESPIRATORY SIMULATORS (SPIROMETRY & BOHR EFFECT)
     // =========================================================================
     function updateSpirometry() {
       const tv = parseInt(document.getElementById('slider-tv').value, 10);
@@ -2060,7 +1990,7 @@
     }
 
     // =========================================================================
-    // 5. CHAPTER 13 NUTRIENT TRACER & MINA CASE REVEAL
+    // 5. DIGESTIVE NUTRIENT TRACER & MINA CASE REVEAL
     // =========================================================================
     const nutrientData = {
       carbs: [
@@ -2120,7 +2050,7 @@
     }
 
     // =========================================================================
-    // 6. CHAPTER 14 SIMULATORS (NFP CALCULATOR & URINALYSIS INTERPRETER)
+    // 6. URINARY SIMULATORS (NFP CALCULATOR & URINALYSIS INTERPRETER)
     // =========================================================================
     function updateNFP() {
       const ghp = parseInt(document.getElementById('nfp-ghp').value, 10);
@@ -2271,7 +2201,7 @@
     }
 
     // =========================================================================
-    // 7. CHAPTER 15 INTERACTIVE 28-DAY CYCLE SCRUBBER
+    // 7. REPRODUCTIVE INTERACTIVE 28-DAY CYCLE SCRUBBER
     // =========================================================================
     function updateCycleDay(dayVal) {
       const day = parseInt(dayVal, 10);
@@ -2343,7 +2273,7 @@
     const models3DConfig = {
       nephron: {
         title: 'Model 1: Nephron & Renal Corpuscle',
-        subtitle: 'Chapter 14 • Structural & Functional Unit of the Kidney',
+        subtitle: 'Structural & Functional Unit of the Kidney',
         hotspots: [
           { id: 'glom', name: '1. Glomerulus (Capillary Tuft)', color: '#E11D48', desc: 'High-pressure fenestrated capillary bed fed by a wide afferent arteriole and drained by a narrower efferent arteriole (GHP = 55 mmHg).', clinical: 'Site of passive glomerular filtration (~125 mL/min). Immune-complex damage causes glomerulonephritis (hematuria + RBC casts).' },
           { id: 'bowman', name: '2. Bowman\'s (Glomerular) Capsule', color: '#F59E0B', desc: 'Double-walled cup surrounding the glomerulus; visceral layer consists of podocytes whose foot processes form filtration slits.', clinical: 'Collects protein-free glomerular filtrate (CHP = 15 mmHg). Elevated capsular pressure from ureteral stones reduces NFP.' },
@@ -2355,7 +2285,7 @@
       },
       alveolus: {
         title: 'Model 2: Alveolus & Pulmonary Capillary Gas Exchange',
-        subtitle: 'Chapter 12 • Respiratory Membrane & O2/CO2 Diffusion',
+        subtitle: 'Respiratory Membrane & O2/CO2 Diffusion',
         hotspots: [
           { id: 'sac', name: '1. Alveolar Sac & Lumen', color: '#60A5FA', desc: 'Grapelike cluster of thin-walled air sacs (~300 million total) providing ~70–80 m2 of surface area for gas exchange.', clinical: 'Alveolar PO2 = 104 mmHg; Alveolar PCO2 = 40 mmHg. Destruction of alveolar walls in emphysema reduces surface area.' },
           { id: 'type1', name: '2. Type I Alveolar Cells (Squamous)', color: '#93C5FD', desc: 'Ultra-thin simple squamous epithelial cells covering 95% of the alveolar surface, fused to capillary endothelium.', clinical: 'Forms the 0.5 µm respiratory membrane allowing rapid passive diffusion of O2 and CO2.' },
@@ -2366,7 +2296,7 @@
       },
       igg: {
         title: 'Model 3: Immunoglobulin (IgG) Y-Shaped Antibody',
-        subtitle: 'Chapter 11 • Humoral Immunity Molecular Structure',
+        subtitle: 'Humoral Immunity Molecular Structure',
         hotspots: [
           { id: 'heavy', name: '1. Heavy Chains (2 Identical Polypeptides)', color: '#2563EB', desc: 'Two ~440-amino-acid chains forming the core Y-scaffold; constant region determines the antibody class (gamma for IgG).', clinical: 'IgG is the most abundant serum antibody (75–80%) and the ONLY isotype able to cross the placenta.' },
           { id: 'light', name: '2. Light Chains (2 Identical Polypeptides)', color: '#0D9488', desc: 'Two shorter (~220-amino-acid) kappa or lambda chains paired alongside the upper arms of the heavy chains.', clinical: 'Together with heavy chains, they form the two identical Fab arms.' },
@@ -2377,7 +2307,7 @@
       },
       gitract: {
         title: 'Model 4: GI Tract Cross-Section & 4 Wall Layers',
-        subtitle: 'Chapter 13 • Concentric Alimentary Canal Histology',
+        subtitle: 'Concentric Alimentary Canal Histology',
         hotspots: [
           { id: 'villi', name: '1. Intestinal Villi & Mucosa (Innermost)', color: '#E11D48', desc: 'Finger-like mucosal projections lined by absorptive enterocytes (with microvilli) and mucus-secreting goblet cells.', clinical: 'Increases absorptive surface area 600&times;. Contains capillary beds (carbs/amino acids) and lacteals (chylomicrons).' },
           { id: 'submucosa', name: '2. Submucosa & Meissner\'s Plexus', color: '#F59E0B', desc: 'Vascular, elastic areolar connective tissue housing blood vessels, lymphatics, and the Submucosal Nerve Plexus.', clinical: 'Regulates glandular secretions and local mucosal blood flow.' },
@@ -2387,7 +2317,7 @@
       },
       follicle: {
         title: 'Model 5: Ovarian Follicle Maturation & Ovulation',
-        subtitle: 'Chapter 15 • Graafian Follicle & Corpus Luteum',
+        subtitle: 'Graafian Follicle & Corpus Luteum',
         hotspots: [
           { id: 'oocyte', name: '1. Secondary Oocyte & Zona Pellucida', color: '#E11D48', desc: 'Haploid gamete arrested in Metaphase II, surrounded by a glycoprotein zona pellucida and corona radiata cells.', clinical: 'Must be fertilized within 12–24 hours of ovulation in the ampulla of the fallopian tube.' },
           { id: 'granulosa', name: '2. Granulosa & Theca Cells', color: '#0D9488', desc: 'Follicular support cells: theca interna produces androgens under LH; granulosa cells express aromatase (under FSH) to convert androgens to Estrogen.', clinical: 'Produces the pre-ovulatory estrogen surge that triggers positive feedback and the Day 14 LH surge.' },
@@ -2765,7 +2695,7 @@
     // =========================================================================
     const flowchartsData = {
       1: {
-        title: 'Flowchart 1: Lymphatic Drainage & Adaptive Immune Activation (Ch. 11)',
+        title: 'Flowchart 1: Lymphatic Drainage & Adaptive Immune Activation',
         subtitle: 'Click any node to inspect fluid return and antigen presentation steps.',
         nodes: [
           { id: 'n1', x: 20, y: 25, w: 150, h: 55, color: '#0D9488', label: '1. Interstitial Fluid\n(~3 L/day excess)', title: '1. Excess Interstitial Fluid & Antigen Pickup', body: 'Blood capillaries filter ~20 L/day and reabsorb ~17 L/day. Excess fluid (~3 L/day), leaked proteins, and pathogens enter blind-ended lymphatic capillaries via overlapping endothelial minivalves.', clinical: 'Elevated capillary hydrostatic pressure (heart failure) or low plasma oncotic pressure (hypoalbuminemia) overwhelms lymphatic drainage, causing pitting edema.' },
@@ -2777,7 +2707,7 @@
         arrows: [[170,52,210,52],[360,52,400,52],[285,80,190,120],[285,80,380,120]]
       },
       2: {
-        title: 'Flowchart 2: Ventilation, Gas Transport & Acid-Base Compensation (Ch. 12)',
+        title: 'Flowchart 2: Ventilation, Gas Transport & Acid-Base Compensation',
         subtitle: 'Click any node to explore respiratory mechanics and pH homeostasis.',
         nodes: [
           { id: 'r1', x: 20, y: 25, w: 150, h: 55, color: '#2563EB', label: '1. Boyle\'s Law\n(&uarr;Vol &rarr; &darr;P_alv)', title: '1. Inspiratory Pressure Gradient (Boyle\'s Law)', body: 'Diaphragm and external intercostal contraction expands thoracic volume &rarr; intrapulmonary pressure drops to 759 mmHg (-1 mmHg below atmospheric) &rarr; bulk air enters alveoli.', clinical: 'Phrenic nerve (C3–C5) injury paralyzes the diaphragm ("C3, 4, 5 keep the diaphragm alive").' },
@@ -2788,7 +2718,7 @@
         arrows: [[170,52,210,52],[360,52,400,52],[475,80,340,120],[210,147,95,80]]
       },
       3: {
-        title: 'Flowchart 3: Lipid Emulsification, Micelles & Chylomicron Lymph Pathway (Ch. 13)',
+        title: 'Flowchart 3: Lipid Emulsification, Micelles & Chylomicron Lymph Pathway',
         subtitle: 'Click any node to trace dietary triglyceride digestion and lymphatic lacteal transport.',
         nodes: [
           { id: 'd1', x: 20, y: 25, w: 150, h: 55, color: '#D97706', label: '1. Duodenal Fat &\nCCK Hormone Release', title: '1. Chyme Entry & Cholecystokinin (CCK) Secretion', body: 'Long-chain fatty acids and amino acids entering the duodenum stimulate enteroendocrine I-cells to secrete CCK into the bloodstream.', clinical: 'CCK is the primary trigger for postprandial biliary colic in patients with cholelithiasis (gallstones).' },
@@ -2799,7 +2729,7 @@
         arrows: [[170,52,210,52],[360,52,400,52],[475,80,340,120]]
       },
       4: {
-        title: 'Flowchart 4: Glomerular Filtration & RAAS Blood Pressure Cascade (Ch. 14)',
+        title: 'Flowchart 4: Glomerular Filtration & RAAS Blood Pressure Cascade',
         subtitle: 'Click any node to inspect renal hemodynamics, RAAS activation, and pharmacologic targets.',
         nodes: [
           { id: 'u1', x: 20, y: 25, w: 150, h: 55, color: '#E11D48', label: '1. &darr;BP / &darr;NaCl &\nRenin Release (JG Cells)', title: '1. Juxtaglomerular Renin Secretion', body: 'Hypotension (&darr;afferent stretch), &darr;macula densa NaCl delivery, or &beta;1 sympathetic stimulation triggers JG granular cells to secrete Renin.', clinical: '&beta;-blockers (e.g., metoprolol) reduce blood pressure partly by inhibiting &beta;1-mediated renin secretion.' },
@@ -2810,7 +2740,7 @@
         arrows: [[170,52,210,52],[360,52,400,52],[475,80,340,120]]
       },
       5: {
-        title: 'Flowchart 5: HPG Axis & Mid-Cycle Estrogen Feedback Switch (Ch. 15)',
+        title: 'Flowchart 5: HPG Axis & Mid-Cycle Estrogen Feedback Switch',
         subtitle: 'Click any node to trace GnRH pulsatility, follicular estradiol, and the Day 14 LH surge.',
         nodes: [
           { id: 'g1', x: 20, y: 25, w: 150, h: 55, color: '#4F46E5', label: '1. Hypothalamic GnRH &\nPituitary FSH / LH', title: '1. Pulsatile GnRH & Gonadotropin Release', body: 'Hypothalamic GnRH stimulates anterior pituitary gonadotrophs to secrete FSH (follicular recruitment & aromatase induction) and LH (theca androgen synthesis).', clinical: 'Continuous non-pulsatile GnRH agonists (leuprolide) paradoxically downregulate GnRH receptors, suppressing sex steroids (used in endometriosis/prostate cancer).' },
@@ -2879,10 +2809,10 @@
     }
 
     // =========================================================================
-    // 10. PRACTICE QUIZZES (35 COMPREHENSIVE EXAM ITEMS: 7 PER CHAPTER)
+    // 10. PRACTICE QUIZZES (35 COMPREHENSIVE EXAM ITEMS: 7 PER SYSTEM)
     // =========================================================================
     const quizQuestions = [
-      // CHAPTER 11 (7 Questions)
+      // LYMPHATIC SYSTEM (7 Questions)
       {
         id: 1, ch: '11',
         q: 'A post-mastectomy patient asks why she is at risk for lymphedema in her right arm. Which anatomical structure normally drains lymph from the right upper extremity and right thorax?',
@@ -2933,7 +2863,7 @@
         rationale: '<strong>Correct (B):</strong> Complement activation culminates in proteins <em>C5b, C6, C7, C8, and multiple C9</em> molecules forming a transmembrane pore called the <em>Membrane Attack Complex (MAC)</em>, causing osmotic cell lysis.<br><strong>Why others are wrong:</strong> (A) Lysozyme is an enzyme in tears/saliva. (C) Somatic hypermutation occurs in germinal center B-cells. (D) Fibrin formation belongs to the coagulation cascade.'
       },
 
-      // CHAPTER 12 (7 Questions)
+      // RESPIRATORY SYSTEM (7 Questions)
       {
         id: 8, ch: '12',
         q: 'A premature neonate born at 28 weeks gestation develops severe tachypnea, nasal flaring, and expiratory grunting (Infant Respiratory Distress Syndrome). Deficiency of which alveolar component directly causes alveolar collapse?',
@@ -2984,7 +2914,7 @@
         rationale: '<strong>Correct (B):</strong> Low pH (&lt;7.35) + low HCO3- (&lt;22 mEq/L) indicates primary <em>metabolic acidosis</em>; the low PaCO2 (&lt;35 mmHg) reflects respiratory hyperventilation compensation, and because pH has not yet returned to 7.35–7.45, it is <em>partially compensated</em>.<br><strong>Why others are wrong:</strong> (A) Respiratory acidosis has elevated PaCO2 (&gt;45). (C) Full compensation requires a normal pH (7.35–7.45). (D) Metabolic alkalosis has elevated pH and HCO3-.'
       },
 
-      // CHAPTER 13 (7 Questions)
+      // DIGESTIVE SYSTEM (7 Questions)
       {
         id: 15, ch: '13',
         q: 'Which layer of the gastrointestinal tract wall houses the Submucosal Nerve Plexus (Meissner\'s plexus) that regulates digestive gland secretion and local blood flow?',
@@ -3035,7 +2965,7 @@
         rationale: '<strong>Correct (C):</strong> Oxidative phosphorylation occurs along the <em>inner mitochondrial membrane</em> via chemiosmotic proton pumping (ATP synthase), with <em>O2</em> acting as the final electron acceptor to form H2O.<br><strong>Why others are wrong:</strong> (A) Glycolysis occurs in the cytosol (2 net ATP). (B) Krebs cycle occurs in the matrix (2 ATP). (D) Smooth ER synthesizes lipids.'
       },
 
-      // CHAPTER 14 (7 Questions)
+      // URINARY SYSTEM (7 Questions)
       {
         id: 22, ch: '14',
         q: 'A patient presents with Glomerular Hydrostatic Pressure (GHP) = 58 mmHg, Capsular Hydrostatic Pressure (CHP) = 18 mmHg, and Blood Colloid Osmotic Pressure (BCOP) = 28 mmHg. Calculate the Net Filtration Pressure (NFP).',
@@ -3086,7 +3016,7 @@
         rationale: '<strong>Correct (B):</strong> Juxtamedullary nephrons possess long Loops of Henle reaching the deep inner medulla (1200 mOsm/kg) surrounded by slow-flowing <em>vasa recta</em> capillaries that preserve the osmotic gradient.<br><strong>Why others are wrong:</strong> (A & D) All nephrons have Bowman\'s capsule and macula densa. (C) Glucose is reabsorbed, not secreted.'
       },
 
-      // CHAPTER 15 (7 Questions)
+      // REPRODUCTIVE SYSTEM (7 Questions)
       {
         id: 29, ch: '15',
         q: 'Tracing the anatomical pathway of spermatozoa from their site of production to ejaculation (SEVEN UP), in which structure do sperm acquire forward motility and functional maturation?',
@@ -3138,6 +3068,14 @@
       }
     ];
 
+    const systemNames = {
+      '11': 'Lymphatic',
+      '12': 'Respiratory',
+      '13': 'Digestive',
+      '14': 'Urinary',
+      '15': 'Reproductive'
+    };
+
     function renderQuiz() {
       const container = document.getElementById('quiz-list');
       const filtered = state.quizFilter === 'all'
@@ -3183,7 +3121,7 @@
         return `
           <div class="bg-white border border-[#E2E8F0] rounded-xl p-5 shadow-sm space-y-3.5">
             <div class="flex items-center justify-between gap-2">
-              <span class="px-2.5 py-0.5 rounded text-xs font-mono font-bold ${chColors[item.ch]}">CHAPTER ${item.ch} &bull; Q${item.id}</span>
+              <span class="px-2.5 py-0.5 rounded text-xs font-mono font-bold ${chColors[item.ch]}">${systemNames[item.ch]} &bull; Q${item.id}</span>
               ${isAnswered
                 ? (chosen === item.ans
                     ? '<span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">Correct</span>'
@@ -3245,7 +3183,6 @@
     // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
       switchTab('ch11');
-      updateProgressUI();
       updateSpirometry();
       updateBohr();
       selectNutrient('carbs');
